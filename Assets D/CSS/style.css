@@ -1,0 +1,28 @@
+.navbar {
+    display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+ul {
+    list-style-type: none;
+    margin:0 ;
+    padding:0 ;
+    overflow: hidden;
+}
+
+li{
+    float: left;
+    padding-top: 10px ;
+    padding-bottom: 10px ;
+    padding-left: 10px ;
+    padding-right: 10px ;
+}
+
+a{
+    text-decoration: none;
+}
+
+.navbar-item ul {
+  list-style-type: none;
+}
